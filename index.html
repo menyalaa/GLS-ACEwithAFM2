@@ -210,11 +210,11 @@ h1, h2 { color: var(--ink); }
 @media (max-width: 1280px) and (min-width: 1001px) { .top .pz-btn > span:not(.car) { display: none; } .top .pz-btn { padding: 8px 10px; } .top .nav > a, .top .dd-b { padding: 10px 7px; letter-spacing: .01em; } }
 #rep { display: none; }
 @media print {
-  @page { size: A4; margin: 10mm 11mm; }
+  @page { size: A4; margin: 12mm 18mm; }
   body > *:not(#rep) { display: none !important; }
   body::before { display: none !important; }
   html, body { background: #fff !important; height: auto !important; min-height: 0 !important; }
-  #rep { break-after: avoid; page-break-after: avoid; }
+  #rep { break-after: avoid; page-break-after: avoid; padding: 0 2mm; box-sizing: border-box; width: 100%; }
   #rep { display: grid !important; gap: 5px; color: #1b1d21; font: 8pt/1.25 "Inter", Arial, sans-serif; }
   #rep * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   #rep .rh { display: flex; justify-content: space-between; gap: 20px; border-bottom: 2px solid #1b1d21; padding-bottom: 8px; }
